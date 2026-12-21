@@ -15,6 +15,6 @@
     },
     "devDependencies": {
         "@astrojs/markdown-remark": "7.3.9",
-        "typescript": "^5.9.2"
+        "typescript": "^7.1.2"
     }
 }
